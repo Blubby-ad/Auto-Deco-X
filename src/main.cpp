@@ -228,7 +228,7 @@ namespace {
         web::WebRequest request;
         request.header("Content-Type", "application/json");
         request.header("Authorization", "Bearer " + token);
-        request.userAgent("Auto-Deco-X/1.1.0");
+        request.userAgent("Auto-Deco-X/1.1.1");
         request.bodyJSON(payload);
 
         setStatus(fmt::format(
@@ -418,8 +418,17 @@ class $modify(AutoDecoXMenuLayer, MenuLayer) {
         menu->setID("auto-deco-x-menu");
         menu->setPosition({0.f, 0.f});
 
+        auto icon = CCSprite::create("auto-deco-icon.png"_spr);
+        CCNode* buttonVisual = icon;
+        if (icon) {
+            icon->setScale(0.34f);
+        } else {
+            buttonVisual = ButtonSprite::create("AUTO DECO X");
+            buttonVisual->setScale(0.7f);
+        }
+
         auto button = CCMenuItemExt::createSpriteExtra(
-            ButtonSprite::create("AUTO DECO X"),
+            buttonVisual,
             [](CCMenuItemSpriteExtra*) {
                 FLAlertLayer::create(
                     "Auto Deco X",
@@ -428,9 +437,10 @@ class $modify(AutoDecoXMenuLayer, MenuLayer) {
                 )->show();
             }
         );
+        button->setID("auto-deco-x-main-menu-button");
         button->setPosition({
-            CCDirector::sharedDirector()->getWinSize().width - 82.f,
-            34.f
+            CCDirector::sharedDirector()->getWinSize().width - 42.f,
+            38.f
         });
         menu->addChild(button);
         this->addChild(menu, 100);

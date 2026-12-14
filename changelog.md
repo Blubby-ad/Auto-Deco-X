@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.1.1
+- Added the matching purple cube-and-paintbrush mod icon.
+- Replaced the main-menu text button with the new branded icon.
+- Registered the icon as a Geode sprite resource.
+
+
 ## v1.1.0
 - Added an in-editor AI DECO button.
 - Added a multiline custom decoration prompt.
