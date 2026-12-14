@@ -1,6 +1,6 @@
 # Auto-Deco-X
 
-Android-only Geometry Dash 2.2091 Geode mod.
+Android-only Geometry Dash 2.2091 Geode mod. The current build targets Geode SDK v6.1.0.
 
 ## v1.1.0 — Prompt-driven AI decoration
 
