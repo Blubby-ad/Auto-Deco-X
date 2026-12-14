@@ -16,7 +16,7 @@ jobs:
         uses: geode-sdk/build-geode-mod@main
         with:
           target: Android64
-          sdk: given
+          sdk: latest
           cli: latest
           build-config: Release
           android-min-sdk: 23
