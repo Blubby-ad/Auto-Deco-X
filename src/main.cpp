@@ -21,14 +21,14 @@ namespace {
         // A small, safe connectivity probe. The production level analyzer will
         // replace this sample with real geometry and candidate decoration anchors.
         matjson::Value payload = matjson::Value::object();
-        payload["geometry"] = matjson::Value::object({
+        payload["geometry"] = matjson::makeObject({
             {"kind", "connectivity_test"},
             {"game_version", "2.2091"},
             {"source", "auto-deco-x"}
         });
 
         matjson::Value anchors = matjson::Value::array();
-        anchors.push(matjson::Value::object({
+        anchors.push(matjson::makeObject({
             {"id", "adx-test-anchor"},
             {"x", 0},
             {"y", 0},
