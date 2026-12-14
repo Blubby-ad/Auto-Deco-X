@@ -5,9 +5,9 @@
     },
     "id": "blubby.auto-deco-x",
     "name": "Auto Deco X",
-    "version": "v1.0.0",
+    "version": "v1.1.0",
     "developer": "Blubby-ad",
-    "description": "Structure-aware AI decoration with Cloud GPT and offline local planning.",
+    "description": "Prompt-driven, structure-aware AI decoration with quick presets and Cloud AI.",
     "settings": {
         "cloud-token": {
             "type": "string",
