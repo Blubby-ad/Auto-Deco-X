@@ -229,7 +229,6 @@ namespace {
         request.header("Content-Type", "application/json");
         request.header("Authorization", "Bearer " + token);
         request.userAgent("Auto-Deco-X/1.1.0");
-        request.timeout(std::chrono::seconds(35));
         request.bodyJSON(payload);
 
         setStatus(fmt::format(
