@@ -33,5 +33,5 @@ jobs:
         if: success()
         with:
           name: Auto-Deco-X-Android64
-          path: build-android64/*.geode
+          path: output/*.geode
           if-no-files-found: warn
