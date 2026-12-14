@@ -1,0 +1,25 @@
+{
+    "geode": ">=v5.0.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "id": "blubby.auto-deco-x",
+    "name": "Auto Deco X",
+    "version": "v1.0.0",
+    "developer": "Blubby-ad",
+    "description": "Structure-aware AI decoration with Cloud GPT and offline local planning.",
+    "settings": {
+        "cloud-token": {
+            "type": "string",
+            "name": "Cloud AI Token",
+            "description": "Your Auto Deco Cloud AI gate token. Never put your OpenAI API key here.",
+            "default": ""
+        },
+        "ai-mode": {
+            "type": "string",
+            "name": "AI Mode",
+            "description": "cloud, local, or hybrid",
+            "default": "hybrid"
+        }
+    }
+}
