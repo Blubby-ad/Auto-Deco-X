@@ -1,0 +1,37 @@
+name: Build Auto Deco X
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build Android64 Geode mod
+        uses: geode-sdk/build-geode-mod@main
+        with:
+          target: Android64
+          sdk: given
+          cli: latest
+          build-config: Release
+          android-min-sdk: 23
+          use-lto: true
+          export-debug: false
+          export-pdb: false
+          bundle-pdb: false
+          combine: false
+          path: ./
+          bindings: geode-sdk/bindings
+
+      - name: Upload mod artifact
+        uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: Auto-Deco-X-Android64
+          path: build-android64/*.geode
+          if-no-files-found: warn
